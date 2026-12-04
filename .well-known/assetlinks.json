@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "cz.tho.office",
+    "sha256_cert_fingerprints": ["A0:A2:06:4C:A9:5E:8A:39:20:E8:D8:DD:A2:35:4E:54:1F:5F:73:D6:AF:55:EF:E1:FF:65:A8:58:C1:DF:82:E2"]
+  }
+}]
